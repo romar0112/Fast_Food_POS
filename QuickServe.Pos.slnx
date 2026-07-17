@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Backend/">
+    <Project Path="src/ApiGateway/QuickServe.ApiGateway.csproj" />
+    <Project Path="src/Services/MenuCatalog/QuickServe.MenuCatalog.Api.csproj" />
+    <Project Path="src/Services/Ordering/QuickServe.Ordering.Api.csproj" />
+  </Folder>
+</Solution>

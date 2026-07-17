@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+**/data/*.json
+**/data/*.tmp
+src/WebApp/node_modules/
+src/WebApp/.next/
+src/WebApp/dist/
+src/WebApp/.wrangler/
+src/WebApp/.npm-cache/
+.runtime/
+*.user
+*.suo
+.vs/

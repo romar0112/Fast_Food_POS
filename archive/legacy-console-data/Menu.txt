@@ -1,0 +1,2 @@
+BURGER --> 90
+FRIES --> 69
